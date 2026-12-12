@@ -1,0 +1,22 @@
+{
+  "id": "splintercell",
+  "name": "Tom Clancy's Splinter Cell",
+  "steamAppId": "13560",
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/13560/library_600x900.jpg",
+  "executables": [
+    "system/SplinterCell.exe"
+  ],
+  "patches": [
+    {
+      "id": "sc-setup",
+      "name": "Splinter Cell Setup 2026",
+      "version": "1.0.0",
+      "description": "Community setup with its own installer window.",
+      "type": "exe",
+      "url": "https://github.com/StayOutOfTheLadiesRestroom/SplintercellSetup2026/releases/download/v1.0.0/SplinterCellSetup2026.exe",
+      "sha256": "ec2f568d88ad9aab218a8d2f660e8c3889a26dc1158c5cbea77512b98f8e171a",
+      "size": 819986432,
+      "warning": "Large download (about 782 MB)."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "deusex",
+  "name": "Deus Ex",
+  "steamAppId": "6910",
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/6910/library_600x900.jpg",
+  "executables": [
+    "System/DeusEx.exe"
+  ],
+  "patches": [
+    {
+      "id": "deusex-setup",
+      "name": "Deus Ex Setup 2026",
+      "version": "4.3.2",
+      "description": "Community setup with its own installer window.",
+      "type": "exe",
+      "url": "https://github.com/StayOutOfTheLadiesRestroom/Deus-Ex-Setup-2026/releases/download/v4.3.2/NewDeusExSetup2026.exe",
+      "sha256": "1557327acf3f5bbdcfd4b5d8456662bc279dec917409551cd2c60ecf63304839",
+      "size": 225443840
+    }
+  ]
+}

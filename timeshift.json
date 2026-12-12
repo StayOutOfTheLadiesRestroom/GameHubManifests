@@ -1,0 +1,21 @@
+{
+  "id": "timeshift",
+  "name": "TimeShift",
+  "steamAppId": "10130",
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/10130/library_600x900.jpg",
+  "executables": [
+    "bin/Timeshift.exe"
+  ],
+  "patches": [
+    {
+      "id": "timeshift-setup",
+      "name": "TimeShift Setup 2026",
+      "version": "1.0.0",
+      "description": "Community setup with its own installer window.",
+      "type": "exe",
+      "url": "https://github.com/StayOutOfTheLadiesRestroom/TimeShiftSetup2026/releases/download/v1.0.0/TimeShiftSetup2026.exe",
+      "sha256": "3f6ab825784a1e0efe1074ccf93017044d52d4fba36527174ece850dafd6fbeb",
+      "size": 78014054
+    }
+  ]
+}

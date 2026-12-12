@@ -1,0 +1,21 @@
+{
+  "id": "anachronox",
+  "name": "Anachronox",
+  "steamAppId": "242940",
+  "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/242940/library_600x900.jpg",
+  "executables": [
+    "anox.exe"
+  ],
+  "patches": [
+    {
+      "id": "anachronox-setup",
+      "name": "Anachronox Setup 2026",
+      "version": "1.0.0",
+      "description": "Community setup with its own installer window.",
+      "type": "exe",
+      "url": "https://github.com/StayOutOfTheLadiesRestroom/AnachronoxSetup2026/releases/download/v1.0.0/AnachronoxSetup2026.exe",
+      "sha256": "be35d2d3d55bed9ea7f3403ca8ab85e061565f4e6a8cf22b5bdbc0140a3512f0",
+      "size": 163577856
+    }
+  ]
+}
